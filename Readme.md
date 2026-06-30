@@ -1,0 +1,3 @@
+## 📂 Data (managed with DVC)
+
+The raw dataset is **not** stored in this repository — it is versioned with [DVC](https://dvc.org/) and kept in a separate remote, so Git stays lightweight. To download it, a new teammate installs DVC (`pip install dvc`) and then runs `dvc pull` from the project root, which fetches `train_data.csv` and `test_data.csv` from the configured DVC remote into their local folder.
